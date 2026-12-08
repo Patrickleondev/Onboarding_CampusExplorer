@@ -104,7 +104,7 @@ const TRANSLATIONS = {
     "install.s1Tag": "STEP 01",
     "install.s1Title": "Download the APK",
     "install.s1Desc":
-      "Tap “Download Android APK” above to download CampusExplorer.apk (9.1 MB) from Google Drive.",
+      "Tap “Download Android APK” above to download CampusExplorer.apk (9.1 MB).",
     "install.s2Tag": "STEP 02",
     "install.s2Title": "Allow installation",
     "install.s2Desc":

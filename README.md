@@ -9,7 +9,7 @@ Le dossier est prêt pour un déploiement statique sans étape de build :
 - **Publish directory :** `.` (`netlify.toml` déjà configuré)
 - **Build command :** *(aucune)*
 
-## Lien APK configuré
+## APK hébergé directement
 
-- Téléchargement direct : `https://drive.usercontent.google.com/download?id=17hQd4MoOKFGiQykeKcoyyDLGPajfL-XE&export=download&confirm=t`
-- Lien de secours Google Drive : `https://drive.google.com/file/d/17hQd4MoOKFGiQykeKcoyyDLGPajfL-XE/view?usp=sharing`
+- Fichier local : [`CampusExplorer.apk`](./CampusExplorer.apk) (téléchargement direct sans redirection Google Drive)
+- Lien miroir Google Drive : `https://drive.google.com/file/d/17hQd4MoOKFGiQykeKcoyyDLGPajfL-XE/view?usp=sharing`
