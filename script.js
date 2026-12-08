@@ -8,6 +8,7 @@ const SCREEN_IMAGES = {
 
 const TRANSLATIONS = {
   fr: {
+    "page.title": "CY Campus Explorer — Télécharger l'application Android (APK)",
     "header.status": "APK v1.0 · 9,1 Mo",
     "hero.tag": "MOBILE COMPUTING · CY CERGY PARIS UNIVERSITÉ",
     "hero.title1": "Votre campus,",
@@ -82,6 +83,7 @@ const TRANSLATIONS = {
     "qr.saveImg": "Télécharger le QR (PNG)",
   },
   en: {
+    "page.title": "CY Campus Explorer — Download Android App (APK)",
     "header.status": "APK v1.0 · 9.1 MB",
     "hero.tag": "MOBILE COMPUTING · CY CERGY PARIS UNIVERSITÉ",
     "hero.title1": "Your campus,",
@@ -157,12 +159,15 @@ const TRANSLATIONS = {
   },
 };
 
-let currentLang = navigator.language && navigator.language.toLowerCase().startsWith("en") ? "en" : "fr";
+let currentLang = "en";
 
 function applyLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang;
   const dict = TRANSLATIONS[lang];
+  if (dict["page.title"]) {
+    document.title = dict["page.title"];
+  }
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
