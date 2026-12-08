@@ -18,6 +18,7 @@ const TRANSLATIONS = {
     "hero.cta": "Télécharger l'APK Android",
     "hero.ctaSub": "CampusExplorer.apk · v1.0 · 9,1 Mo",
     "hero.howTo": "Comment installer l'APK ? ↓",
+    "hero.watchDemo": "Voir la démo vidéo ↓",
     "hero.driveFallback": "Ouvrir sur Google Drive ↗",
     "hero.specGps": "Suivi GPS & Hors-ligne",
     "tabs.home": "Accueil",
@@ -53,6 +54,13 @@ const TRANSLATIONS = {
     "features.f4Title": "Favoris & Historique SQLite",
     "features.f4Desc":
       "Enregistrez vos bâtiments préférés (SharedPreferences) et retrouvez vos parcours passés avec date, durée et distance.",
+    "video.title": "Démo vidéo complète de l'application",
+    "video.badge": "02:47 · Capture vidéo réelle sur Android",
+    "video.desc":
+      "Découvrez CY Campus Explorer en fonctionnement sur smartphone Android : navigation par catégories, carte OpenStreetMap avec filtres, guidage piéton pas à pas, suivi GPS en arrière-plan et lieux enregistrés.",
+    "video.p1": "Écran d'accueil, catégories et lieux phares de CY Cergy",
+    "video.p2": "Carte interactive, filtres, recherche et guidage piéton",
+    "video.p3": "Suivi de parcours en arrière-plan, notification et historique",
     "gallery.title": "Aperçu des écrans réels",
     "gallery.note": "Captures issues de l'application Android",
     "gallery.s1": "Accueil",
@@ -93,6 +101,7 @@ const TRANSLATIONS = {
     "hero.cta": "Download Android APK",
     "hero.ctaSub": "CampusExplorer.apk · v1.0 · 9.1 MB",
     "hero.howTo": "How to install the APK? ↓",
+    "hero.watchDemo": "Watch video demo ↓",
     "hero.driveFallback": "Open in Google Drive ↗",
     "hero.specGps": "GPS Tracking & Offline Ready",
     "tabs.home": "Home",
@@ -128,6 +137,13 @@ const TRANSLATIONS = {
     "features.f4Title": "Bookmarks & SQLite History",
     "features.f4Desc":
       "Save your favourite buildings (SharedPreferences) and review past walks with date, duration and distance.",
+    "video.title": "Full app video demo",
+    "video.badge": "02:47 · Live Android screen recording",
+    "video.desc":
+      "Watch CY Campus Explorer running on an Android phone before installing: browse campus categories, filter places on OpenStreetMap, launch turn-by-turn walking directions, start background GPS tracking, and review saved places.",
+    "video.p1": "Home screen, categories & featured CY Cergy places",
+    "video.p2": "Interactive map, filters, search & route guidance",
+    "video.p3": "Background walk tracking, notification & saved history",
     "gallery.title": "Real app screens",
     "gallery.note": "Screenshots taken from the Android app",
     "gallery.s1": "Home",

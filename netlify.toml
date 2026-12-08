@@ -14,3 +14,9 @@
     Content-Type = "application/vnd.android.package-archive"
     Content-Disposition = "attachment; filename=\"CampusExplorer.apk\""
     Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/assets/*.mp4"
+  [headers.values]
+    Content-Type = "video/mp4"
+    Cache-Control = "public, max-age=86400"
